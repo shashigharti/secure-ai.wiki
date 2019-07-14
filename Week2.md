@@ -14,3 +14,9 @@ https://www.kaggle.com/onealbao/dicom-to-jpeg-conversion-kernel
 
 
 Note: Before running this code, copy your dicom images downloaded from kaggle competition site to dicom-images-test folder. You may change your folder name as per the need and update the path in the code.
+
+
+### Google collab
+* https://github.com/shashigharti/secure-ai/blob/master/week2/collab/dicom_to_jpeg_conversion_kernel.ipynb
+
+Note: Upload images in google collab 
