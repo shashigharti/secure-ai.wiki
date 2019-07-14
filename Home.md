@@ -4,7 +4,7 @@ https://www.kaggle.com/onealbao/dicom-to-jpeg-conversion-kernel
 * Getting Started: A reference model framework for getting started on this dataset can be reviewed. https://www.kaggle.com/juliaelliott/siim-reference-model
 
 
-##Running code locally
+## Running code locally
 * Install conda
 * Create a virtual environment (https://uoa-eresearch.github.io/eresearch-cookbook/recipe/2014/11/20/conda/)
 * Install pydicon library (https://anaconda.org/conda-forge/pydicom)
