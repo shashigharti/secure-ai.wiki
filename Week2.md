@@ -1,4 +1,3 @@
-# Week2
 ### Plan
 * Convert DCM Format to jpeg or other image types:
 https://www.kaggle.com/onealbao/dicom-to-jpeg-conversion-kernel
