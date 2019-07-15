@@ -19,4 +19,12 @@ Note: Before running this code, copy your dicom images downloaded from kaggle co
 ### Google collab
 * https://github.com/shashigharti/secure-ai/blob/master/week2/collab/dicom_to_jpeg_conversion_kernel.ipynb
 
-Note: Upload images in google collab 
+Note: Upload images in google collab
+
+### wget Dropbox link to vm
+* Open Jupyter Notebook on your vm and open Terminal in the 'New' dropdown button
+* Put in code: `wget -O siim.tar.gz "xxxx"` to download the dataset
+* Put in code: `tar xvzf siim.tar.gz`to extract data
+
+Note: xxxx is Shashi's Dropbox shared link
+      <span style="color:red">!!! Remember to change `dl=0` to `dl=1`</span>
