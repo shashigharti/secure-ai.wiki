@@ -21,10 +21,10 @@ Note: Before running this code, copy your dicom images downloaded from kaggle co
 
 Note: Upload images in google collab
 
-### wget Dropbox link to vm
+### `wget` Dropbox link to vm
 * Open Jupyter Notebook on your vm and open Terminal in the 'New' dropdown button
 * Put in code: `wget -O siim.tar.gz "xxxx"` to download the dataset
 * Put in code: `tar xvzf siim.tar.gz`to extract data
 
-Note: xxxx is Shashi's Dropbox shared link
-      <span style="color:red">!!! Remember to change `dl=0` to `dl=1`</span>
+Note: xxxx is Shashi's Dropbox shared link. <\br>
+!!! Remember to change `dl=0` to `dl=1`
