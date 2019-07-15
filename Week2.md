@@ -26,5 +26,5 @@ Note: Upload images in google collab
 * Put in code: `wget -O siim.tar.gz "xxxx"` to download the dataset
 * Put in code: `tar xvzf siim.tar.gz`to extract data
 
-Note: xxxx is Shashi's Dropbox shared link. <\br>
+Note: xxxx is Shashi's Dropbox shared link. </br>
 !!! Remember to change `dl=0` to `dl=1`
